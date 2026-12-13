@@ -3,6 +3,15 @@
 
 An embedded **Non-Intrusive Load Monitoring (NILM)** system that identifies individual electrical appliances from aggregate measurements at a single mains measurement point.
 
+## Team
+
+This project was developed as a four-member college mini-project. All team members contributed equally to the design, implementation, hardware integration, firmware development and testing.
+
+- Anagha Peter — [@AnaghaPeter](https://github.com/AnaghaPeter)
+- Krishnaveni V A — [@venikrishna-10](https://github.com/venikrishna-10)
+- Reghuram S M — [@reghu21](https://github.com/reghu21)
+- Viswajith K S — [@26heij](https://github.com/26heij)
+
 ## Overview
 
 Conventional energy meters measure the total electricity consumption but do not identify which appliances are operating. This project explores NILM using an ESP32 microcontroller to analyse voltage and current measurements and identify selected household appliances without installing individual sensors on each appliance.
